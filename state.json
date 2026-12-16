@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T03:54:02.361275+00:00",
+  "updated_at": "2026-12-16T15:16:35.031972+00:00",
   "mode": "PAPER",
   "starting_balance": 10000.0,
   "cash": 10077.364315459821,
@@ -22,12 +22,12 @@
       "token_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "symbol": "PUMP",
       "name": "Pump",
-      "price": 0.002358,
-      "liquidity_usd": 17553594.62,
-      "volume_24h_usd": 2049477.73,
-      "price_change_24h_pct": 4.8,
+      "price": 0.002287,
+      "liquidity_usd": 17286615.89,
+      "volume_24h_usd": 1652435.87,
+      "price_change_24h_pct": 0.55,
       "url": "https://dexscreener.com/solana/2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd",
-      "score": 85
+      "score": 73
     },
     {
       "chain": "ethereum",
@@ -36,12 +36,12 @@
       "token_address": "0x6982508145454Ce325dDbE47a25d4ec3d2311933",
       "symbol": "PEPE",
       "name": "Pepe",
-      "price": 3.526e-06,
-      "liquidity_usd": 21196532.15,
-      "volume_24h_usd": 1361129.97,
-      "price_change_24h_pct": 0.87,
+      "price": 3.554e-06,
+      "liquidity_usd": 20764981.85,
+      "volume_24h_usd": 1401957.91,
+      "price_change_24h_pct": 2.15,
       "url": "https://dexscreener.com/ethereum/0xa43fe16908251ee70ef74718545e4fe6c5ccec9f",
-      "score": 73
+      "score": 85
     },
     {
       "chain": "solana",
@@ -50,26 +50,26 @@
       "token_address": "FeAQaPgYiaAHnHbuSfGqVFF8eao5hTgwjXdzmSfbMTw3",
       "symbol": "MEME",
       "name": "Memecoin",
-      "price": 0.0006426,
-      "liquidity_usd": 64109812.94,
-      "volume_24h_usd": 435603.05,
-      "price_change_24h_pct": 0.0,
+      "price": 0.000643,
+      "liquidity_usd": 64146540.88,
+      "volume_24h_usd": 407047.38,
+      "price_change_24h_pct": 0.03,
       "url": "https://dexscreener.com/solana/6xvigvxwmmfemhwgspckyftngovujbyaxn5h19sumdiv",
-      "score": 40
+      "score": 48
     },
     {
       "chain": "solana",
       "dex": "raydium",
-      "pair_address": "8JWZxNhbU4Svkz5REbUS4z6c1ZZwhcMCAfSrfxL5HBFW",
-      "token_address": "Ci11wAJVj4tMeBo4EJUUKNnejAvHorcktcMSHmSLQdx4",
-      "symbol": "DOGE",
-      "name": "Dogecoin",
-      "price": 0.07461,
-      "liquidity_usd": 73732647.1,
-      "volume_24h_usd": 180254.4,
-      "price_change_24h_pct": 0.0,
-      "url": "https://dexscreener.com/solana/8jwzxnhbu4svkz5rebus4z6c1zzwhcmcafsrfxl5hbfw",
-      "score": 40
+      "pair_address": "8MUw4csFLjRBrYWse3tdyj2JGmYK6oivcsYdpJowHrkd",
+      "token_address": "7rwt1qNyj2nax6XduUFpQBn48aoS4UttSMcxhwxPEgwa",
+      "symbol": "PEPE",
+      "name": "Pepe",
+      "price": 4.009e-06,
+      "liquidity_usd": 3736569.5,
+      "volume_24h_usd": 176856.84,
+      "price_change_24h_pct": -0.37,
+      "url": "https://dexscreener.com/solana/8muw4csfljrbrywse3tdyj2jgmyk6oivcsydpjowhrkd",
+      "score": 47
     },
     {
       "chain": "solana",
@@ -79,11 +79,25 @@
       "symbol": "PEPE",
       "name": "Pepe",
       "price": 4.18e-06,
-      "liquidity_usd": 3891575.05,
-      "volume_24h_usd": 180254.4,
-      "price_change_24h_pct": -0.19,
+      "liquidity_usd": 3891578.82,
+      "volume_24h_usd": 127842.15,
+      "price_change_24h_pct": 0.0,
       "url": "https://dexscreener.com/solana/ntms39auhvwy4nky4f73uq7qmfesimvtazbnr7ql4vp",
-      "score": 47
+      "score": 43
+    },
+    {
+      "chain": "solana",
+      "dex": "raydium",
+      "pair_address": "8JWZxNhbU4Svkz5REbUS4z6c1ZZwhcMCAfSrfxL5HBFW",
+      "token_address": "Ci11wAJVj4tMeBo4EJUUKNnejAvHorcktcMSHmSLQdx4",
+      "symbol": "DOGE",
+      "name": "Dogecoin",
+      "price": 0.07461,
+      "liquidity_usd": 73732650.87,
+      "volume_24h_usd": 127828.99,
+      "price_change_24h_pct": -0.01,
+      "url": "https://dexscreener.com/solana/8jwzxnhbu4svkz5rebus4z6c1zzwhcmcafsrfxl5hbfw",
+      "score": 44
     },
     {
       "chain": "solana",
@@ -93,39 +107,11 @@
       "symbol": "PEPE",
       "name": "Pepe",
       "price": 3.999e-06,
-      "liquidity_usd": 3656550.37,
-      "volume_24h_usd": 180254.4,
-      "price_change_24h_pct": 0.0,
+      "liquidity_usd": 3656554.13,
+      "volume_24h_usd": 127828.99,
+      "price_change_24h_pct": -0.07,
       "url": "https://dexscreener.com/solana/2qfei1rtpdwzlr1n1kbq7c8s3s6os5mxyr8sn65bvvxs",
-      "score": 43
-    },
-    {
-      "chain": "solana",
-      "dex": "raydium",
-      "pair_address": "23Lb6pSqtigcZh3aAJ7HfxJNEq9Fm4SeQ87VKEQtQ1G3",
-      "token_address": "BktN8iz9mV9MEPwLDZKMSCzqwZQ5kXt5QM4z6DjSDXen",
-      "symbol": "PEPE",
-      "name": "Pepe",
-      "price": 2.999e-06,
-      "liquidity_usd": 2810241.78,
-      "volume_24h_usd": 180191.73,
-      "price_change_24h_pct": 0.0,
-      "url": "https://dexscreener.com/solana/23lb6psqtigczh3aaj7hfxjneq9fm4seq87vkeqtq1g3",
-      "score": 50
-    },
-    {
-      "chain": "solana",
-      "dex": "raydium",
-      "pair_address": "7q2dQbjtxxP4DqmHEC2nsGXWSytQ8jaxdyGswmAg3PFP",
-      "token_address": "9593dFjsLKKRAaz4LX1eK2DDEgrzfu3idb6yvMysD6A1",
-      "symbol": "PUMP",
-      "name": "Pump.fun",
-      "price": 0.002255,
-      "liquidity_usd": 2050315.42,
-      "volume_24h_usd": 180191.73,
-      "price_change_24h_pct": -0.4,
-      "url": "https://dexscreener.com/solana/7q2dqbjtxxp4dqmhec2nsgxwsytq8jaxdygswmag3pfp",
-      "score": 54
+      "score": 47
     },
     {
       "chain": "solana",
@@ -136,10 +122,24 @@
       "name": "DOGE",
       "price": 0.08386,
       "liquidity_usd": 838432714.05,
-      "volume_24h_usd": 180191.42,
+      "volume_24h_usd": 90196.01,
       "price_change_24h_pct": 0.0,
       "url": "https://dexscreener.com/solana/9zpduztx1cdpwtafxsrc8bkdagr2oetzcptcsty6dq84",
-      "score": 40
+      "score": 35
+    },
+    {
+      "chain": "solana",
+      "dex": "raydium",
+      "pair_address": "BttaBirnpLJbystxxnwYhSejWT4s3Lbij5dpuXLNuDtQ",
+      "token_address": "DogePMoL8zXQtYbvAYNFTFST9pewYi6uHWpZvFUtnBBz",
+      "symbol": "DOGE",
+      "name": "DOGE",
+      "price": 0.1112,
+      "liquidity_usd": 111058678.05,
+      "volume_24h_usd": 90196.01,
+      "price_change_24h_pct": -0.01,
+      "url": "https://dexscreener.com/solana/bttabirnpljbystxxnwyhsejwt4s3lbij5dpuxlnudtq",
+      "score": 39
     },
     {
       "chain": "solana",
@@ -150,10 +150,10 @@
       "name": "DOGE",
       "price": 0.07235,
       "liquidity_usd": 72153514.14,
-      "volume_24h_usd": 180191.42,
-      "price_change_24h_pct": -0.01,
+      "volume_24h_usd": 90196.01,
+      "price_change_24h_pct": 0.0,
       "url": "https://dexscreener.com/solana/85dczq3uuz7mvhc1azs9qwwtcunurb1wfyepfk7w8jvn",
-      "score": 44
+      "score": 35
     }
   ],
   "trades": [
@@ -995,14 +995,6 @@
     }
   ],
   "equity_history": [
-    {
-      "tick": 1596,
-      "timestamp": "2026-10-26T20:06:47.840763+00:00",
-      "equity": 10077.364315459821,
-      "cash": 10077.364315459821,
-      "pnl": 77.36431545982123,
-      "pnl_pct": 0.7736431545982123
-    },
     {
       "tick": 1597,
       "timestamp": "2026-10-26T20:38:19.828499+00:00",
@@ -2594,9 +2586,17 @@
       "cash": 10077.364315459821,
       "pnl": 77.36431545982123,
       "pnl_pct": 0.7736431545982123
+    },
+    {
+      "tick": 1796,
+      "timestamp": "2026-12-16T15:16:35.031972+00:00",
+      "equity": 10077.364315459821,
+      "cash": 10077.364315459821,
+      "pnl": 77.36431545982123,
+      "pnl_pct": 0.7736431545982123
     }
   ],
-  "tick": 1795,
+  "tick": 1796,
   "risk": {
     "max_risk_per_trade_pct": 1.0,
     "max_open_positions": 2,
